@@ -1,0 +1,42 @@
+@import "~bootstrap/dist/css/bootstrap.min.css";
+
+body {
+  background-color: #ffffff;
+  color: #222222;
+}
+
+.app-shell {
+  max-width: 980px;
+  margin: 16px auto 0;
+  padding: 0 12px 24px;
+}
+
+.app-title {
+  margin: 0 0 8px;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.app-nav {
+  background-color: #3f3f46;
+  padding: 6px 8px;
+}
+
+.app-nav a {
+  display: inline-block;
+  background-color: #7c3aed;
+  color: #ffffff;
+  text-decoration: none;
+  padding: 4px 10px;
+  margin-right: 6px;
+  border-radius: 2px;
+  font-size: 12px;
+}
+
+.app-nav a.active {
+  background-color: #5b21b6;
+}
+
+.app-content {
+  margin-top: 16px;
+}

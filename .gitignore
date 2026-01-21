@@ -1,0 +1,5 @@
+angular8-springboot-client/node_modules/
+angular8-springboot-client/dist/
+demo/target/
+.env
+*.log

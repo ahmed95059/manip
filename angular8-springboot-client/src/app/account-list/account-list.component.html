@@ -1,0 +1,27 @@
+<h2>Accounts</h2>
+<table class="table table-striped">
+  <thead>
+  <tr>
+    <th>Firstname</th>
+    <th>Lastname</th>
+    <th>CIN</th>
+    <th>Account Number</th>
+    <th>Agency</th>
+    <th>Amount</th>
+    <th></th>
+  </tr>
+  </thead>
+  <tbody>
+  <tr *ngFor="let account of accounts | async">
+    <td>{{account.firstName}}</td>
+    <td>{{account.lastName}}</td>
+    <td>{{account.cin}}</td>
+    <td>{{account.accountNumber}}</td>
+    <td>{{account.agency}}</td>
+    <td>{{account.amount}}</td>
+    <td>
+      <button (click)="deleteAccount(account.id)" class="btn btn-danger btn-sm">Delete</button>
+    </td>
+  </tr>
+  </tbody>
+</table>
